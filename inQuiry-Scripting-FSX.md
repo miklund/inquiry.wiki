@@ -43,4 +43,4 @@ fsi CreateProduct.fsx
 
 And then verify in the web interface that your product was created.
 
-![The product was saved in inRiver](./saved-product.png)
+![The product was saved in inRiver](./img/saved-product.png)

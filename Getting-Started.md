@@ -10,13 +10,13 @@ This means that inQuiry is a tool that will let you do _more with less code_ and
 
 Start with creating a new F# Console project. These are available in any Visual Studio under `Other Languages`.
 
-![Create a new F# console project](./new-project.png)
+![Create a new F# console project](./img/new-project.png)
 
 inQuiry is an F# type provider and will only work with F#. You will not be able to use inQuiry from a C# project. (more later how C# can be integrated to inQuiry)
 
 Right click on the project in Solution Explorer and choose `Manage NuGet Packages`. Click `Browse` and search for `inQuiry`. Add the package to your project.
 
-![Add inQuiry to your project](./manage-nuget-packages.png)
+![Add inQuiry to your project](./img/manage-nuget-packages.png)
 
 You can also add it from the `Package Manager Console` that you find in the menu bar `View/Other Windows/Package Manager Console` and then type the following command.
 
@@ -88,4 +88,4 @@ This code was written with the inRiver demo database. The constructor parameters
 
 Run the code and verify that you'll get a product in the database.
 
-![The saved product in inRiver](./inriver-product.png)
+![The saved product in inRiver](./img/inriver-product.png)
