@@ -7,3 +7,4 @@
 
 * [Update an Entity](update-entity/)
 * [Using inQuiry from F# Script (FSX)](inquiry-scripting-fsx/)
+* [Writing an XML File Import for inRiver using inQuiry](xml-file-import/)
